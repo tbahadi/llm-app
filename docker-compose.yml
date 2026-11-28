@@ -1,0 +1,7 @@
+services:
+  llm-app:
+    build: .
+    container_name: llm-app
+    ports:
+      - "8080:5000"
+    restart: unless-stopped
