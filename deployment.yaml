@@ -14,8 +14,8 @@ spec:
     spec:
       containers:
         - name: llm-app
-          image: llm-app:v1
-          imagePullPolicy: Never
+          image: ghcr.io/tbahadi/llm-app:c68841052e662d8b1898b87bd8f06a1b4700adf9
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 5000
           env:
