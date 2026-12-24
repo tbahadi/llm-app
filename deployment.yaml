@@ -18,6 +18,12 @@ spec:
           imagePullPolicy: Never
           ports:
             - containerPort: 5000
+          env:
+            - name: ANTHROPIC_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: llm-secret
+                  key: ANTHROPIC_API_KEY
           readinessProbe:
             httpGet:
               path: /health
